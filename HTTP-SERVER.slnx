@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../hTTP-cLIENT-starter/hTTP-cLIENT-starter.csproj" />
+  <Project Path="HTTP-SERVER.csproj" />
+</Solution>
